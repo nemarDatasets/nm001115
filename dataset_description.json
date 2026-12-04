@@ -1,0 +1,37 @@
+{
+  "Name": "EEGET-RSOD: Simultaneous EEG and Eye-Tracking Dataset for Remote Sensing Object Detection",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "ICE HE",
+    "Bing He",
+    "Hongqiang Zhang",
+    "Tong Qin",
+    "Bowen Shi",
+    "Qiao Wang",
+    "Weihua Dong"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.26943565",
+      "URL": "https://figshare.com/articles/dataset/EEGET-RSOD/26943565/2"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "This study was approved by the Ethics Committee of Beijing Normal University (No: 20221024111). (PMC12006373, Ethics statement)"
+  ],
+  "ReferencesAndLinks": [
+    "https://figshare.com/articles/dataset/EEGET-RSOD/26943565/2",
+    "https://doi.org/10.1038/s41597-025-04995-w"
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
