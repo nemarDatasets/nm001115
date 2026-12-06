@@ -1,5 +1,5 @@
 {
-  "Name": "EEGET-RSOD: Simultaneous EEG and Eye-Tracking Dataset for Remote Sensing Object Detection",
+  "Name": "EEGET-RSOD (He et al., 2025)",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
   "Authors": [
@@ -20,12 +20,12 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "10.6084/m9.figshare.26943565",
+      "DOI": "10.6084/m9.figshare.26943565.v2",
       "URL": "https://figshare.com/articles/dataset/EEGET-RSOD/26943565/2"
     }
   ],
   "License": "CC-BY-4.0",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "EthicsApprovals": [
     "This study was approved by the Ethics Committee of Beijing Normal University (No: 20221024111). (PMC12006373, Ethics statement)"
   ],
