@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "EEGET-RSOD (He et al., 2025)",
-  "description": "EEGET-RSOD is the EEG part of a simultaneous EEG and eye-tracking dataset for remote sensing object detection: 38 participants, one raw EDF+ recording each (24.34 hours in total), recorded with a Neuroelectrics Enobio 32 at 500 Hz while participants searched for airplanes in remote sensing images. The eye-tracking recordings of the upstream release are not part of this deposit.",
-  "methods_description": "Raw EDF+ recordings (32 EEG channels referenced to the right mastoid and three accelerometer channels, 500 Hz) from the upstream Figshare record, version 2, are deposited unchanged except for the recording identification and start date/time fields of the EDF header, which were reset. Markers stored in the EDF+ annotations are listed as events as recorded. No filtering, re-referencing or resampling was applied during conversion.",
+  "description": "EEGET-RSOD is a simultaneous EEG and eye-tracking dataset for remote sensing object detection. This BIDS deposit contains the EEG portion only: 32-channel Enobio recordings from 38 remote sensing experts who searched for airplanes in 1,000 remote sensing images under a 3-second viewing limit. The dataset supports research on human visual attention, cognitive processing of images at the level of brain activity, and machine learning for remote sensing interpretation.",
+  "methods_description": "EEG was recorded with a Neuroelectrics Enobio 32 system (32 silver chloride gel electrodes, 10-20 placement, right mastoid reference, 500 Hz sampling, impedance below 5 kOhm) together with three accelerometer channels. After a 13-point eye-tracking calibration and keypress training, participants viewed five blocks of 100 images, each shown for 3,000 ms and separated by a 500 ms grayscale image. They searched for and fixated on all airplanes. Keyboard markers were stored in the EDF+ annotation channel to align the EEG with the eye-tracking recordings.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,19 +21,19 @@
       "term": "EEG"
     },
     {
-      "term": "electroencephalography"
-    },
-    {
-      "term": "object detection"
+      "term": "eye tracking"
     },
     {
       "term": "remote sensing"
     },
     {
+      "term": "object detection"
+    },
+    {
       "term": "visual search"
     },
     {
-      "term": "accelerometer"
+      "term": "visual attention"
     }
   ],
   "related_identifiers": [
@@ -58,16 +58,6 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "10.21105/joss.01896",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "10.1038/s41597-019-0104-8",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
       "identifier": "10.6084/m9.figshare.26943565.v2",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
@@ -88,5 +78,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "3fd8abe6b7de50a1a689472f5abf8a819c872e5f2e0fd246fa2c1dbdd8edb9ba"
+  "source_hash": "5e474147666e3c73520889c7042f96ca05495af377d3d812ab89b8fd1bfe17ee"
 }
