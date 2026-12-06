@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "EEGET-RSOD (He et al., 2025)",
+  "description": "A BIDS conversion of simultaneous EEG and eye-tracking recordings collected while 38 participants performed a remote sensing object detection task. The deposit contains raw EDF+ EEG recordings (32 channels at 500 Hz plus accelerometer channels) with trigger-based events, converted without altering signal values. Preprocessed derivatives, eye-tracking data, stimuli, saliency maps and annotations remain in the upstream release.",
+  "methods_description": "EEG was recorded with a Neuroelectrics Enobio 32 system at 500 Hz, using 32 10-20 channels referenced to the right mastoid and 3 auxiliary accelerometer channels. Participants performed a remote sensing object detection task in blocks started and ended by key presses. Raw EDF+ files were converted to BIDS using MNE-BIDS, and the trigger markers (Trigger#1 to Trigger#5) were preserved verbatim.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "ICE HE": {
       "orcid": "0000-0003-3012-0348"
@@ -14,6 +19,23 @@
     "Qiao Wang": {},
     "Weihua Dong": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Eye tracking"
+    },
+    {
+      "term": "object detection"
+    },
+    {
+      "term": "remote sensing"
+    },
+    {
+      "term": "visual attention"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.26943565",
@@ -44,16 +66,18 @@
       "identifier": "10.1038/s41597-019-0104-8",
       "identifier_type": "DOI",
       "relation_type": "References"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.26943565.v2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
-  "title": "EEGET-RSOD: Simultaneous EEG and Eye-Tracking Dataset for Remote Sensing Object Detection",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "2.88 GB (40 files)"
   ],
@@ -64,24 +88,5 @@
     ".md",
     ".tsv"
   ],
-  "description": "EEGET-RSOD is a dataset of simultaneous electroencephalography (EEG) and eye-tracking recordings from 38 participants performing a remote sensing object detection task. It is intended to support research on visual search and attention in remote sensing image interpretation. This BIDS-formatted deposit is a signal-identical conversion of the original figshare release.",
-  "methods_description": "EEG was recorded with a Neuroelectrics Enobio 32 device at a sampling rate of 500 Hz while participants performed an object detection task, with simultaneous eye tracking. The original release was converted to BIDS using MNE-BIDS without altering signal values.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "eye tracking"
-    },
-    {
-      "term": "remote sensing"
-    },
-    {
-      "term": "object detection"
-    },
-    {
-      "term": "visual search"
-    }
-  ],
-  "source_hash": "84efc6bb664b8c1c2a733544235c4e47f06ccdbe951e71c8d6beb0b8a64656c9"
+  "source_hash": "2e429ec51f8b4e9fb24d2f22e8998fb327f976f2fce7fbffff44493d5daf9443"
 }
