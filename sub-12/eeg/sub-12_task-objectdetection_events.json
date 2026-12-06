@@ -1,24 +1,26 @@
 {
   "onset": {
-    "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
+    "Description": "Onset of the marker in seconds from the start of the recording, as stored in the EDF+ annotations.",
     "Units": "s"
   },
   "duration": {
-    "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
+    "Description": "Duration of the marker in seconds. The EDF+ annotations carry no duration, so every marker is an instant (0).",
     "Units": "s"
   },
-  "sample": {
-    "Description": "The event onset time in number of sampling points.First sample is 0."
+  "trial_type": {
+    "Description": "Text of the EDF+ annotation, exactly as recorded by the EEG system.",
+    "Levels": {
+      "Trigger#1": "Marker labelled 'Trigger#1' in the EDF+ annotations, kept as recorded. The upstream record does not document it. It occurs only before the first 'Trigger#3' of a recording, and the upstream eye-tracking logs contain no keypress message for key 1.",
+      "Trigger#2": "Marker labelled 'Trigger#2' in the EDF+ annotations, kept as recorded. The upstream record does not document it. It occurs only before the first 'Trigger#3' of a recording, and the upstream eye-tracking logs contain no keypress message for key 2.",
+      "Trigger#3": "Marker labelled 'Trigger#3' in the EDF+ annotations, kept as recorded. Where it could be paired by time with the upstream eye-tracking log, it coincides with the logged message 'UE-keypress NumPad3'. The paper says that keypresses were recorded in both systems to mark the start and end of each block; it does not state which key or marker is which.",
+      "Trigger#4": "Marker labelled 'Trigger#4' in the EDF+ annotations, kept as recorded. Where it could be paired by time with the upstream eye-tracking log, it coincides with the logged message 'UE-keypress NumPad4'. The paper says that keypresses were recorded in both systems to mark the start and end of each block; it does not state which key or marker is which.",
+      "Trigger#5": "Marker labelled 'Trigger#5' in the EDF+ annotations, kept as recorded. Where it could be paired by time with the upstream eye-tracking log, it coincides with the logged message 'UE-keypress NumPad5'. The paper does not describe this key."
+    }
   },
   "value": {
-    "Description": "The event code (also known as trigger code or event ID) associated with the event."
+    "Description": "Number n taken from the annotation text 'Trigger#n' (1 to 5), as recorded."
   },
-  "trial_type": {
-    "Description": "Synchronization and block event markers extracted from EDF+ annotations; block start/end and instruction keypresses cross-referenced against ET/*.txt.",
-    "Levels": {
-      "Trigger#1": "Pre-task / synchronization marker before main object detection blocks (not documented as a NumPad key in ET/*.txt; per PMC12006373)",
-      "Trigger#2": "Pre-task / calibration marker before main object detection blocks (not documented as a NumPad key in ET/*.txt; per PMC12006373)",
-      "Trigger#3": "Block start marker corresponding to NumPad3 keypress (`UE-keypress NumPad3` following `testtext.rtf` in `ET/*.txt`)"
-    }
+  "sample": {
+    "Description": "Sample index of the marker in the recording (onset times the 500 Hz sampling rate); the first sample is 0."
   }
 }

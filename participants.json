@@ -1,5 +1,22 @@
 {
+  "sex": {
+    "Description": "Sex as listed in Table 1 of the dataset paper (doi:10.1038/s41597-025-04995-w).",
+    "Levels": {
+      "F": "Female",
+      "M": "Male"
+    }
+  },
+  "age": {
+    "Description": "Age in years, as listed in Table 1 of the dataset paper.",
+    "Units": "years"
+  },
+  "education_level": {
+    "Description": "Educational level, as listed in Table 1 of the dataset paper."
+  },
   "occupation": {
-    "Description": "Participant expertise group"
+    "Description": "All participants are 'experts for remote sensing object detection': they had completed remote sensing courses and passed a remote sensing image interpretation test (accuracy above 90%) before the experiment.",
+    "Levels": {
+      "remote_sensing_expert": "Remote sensing object detection expert as defined above"
+    }
   }
 }

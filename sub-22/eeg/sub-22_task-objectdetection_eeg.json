@@ -1,10 +1,20 @@
 {
   "TaskName": "objectdetection",
+  "TaskDescription": "Remote sensing object detection. Participants viewed remote sensing images in five blocks of 100 images and were instructed to search for and fixate on all airplanes in each image. Each image was displayed for 3,000 ms, with a grayscale image shown for 500 ms between images; participants could rest between blocks.",
+  "Instructions": "Search for and fixate on all airplanes in the image.",
   "Manufacturer": "Neuroelectrics",
+  "ManufacturersModelName": "Enobio 32",
   "PowerLineFrequency": 50.0,
   "SamplingFrequency": 500.0,
-  "SoftwareFilters": "n/a",
-  "RecordingDuration": 3148.998,
+  "SoftwareFilters": {
+    "EDF+ header prefilter field 'HP:0.1Hz' (some channels also carry the word 'Clipped')": {
+      "HighpassFilter": {
+        "CutoffFrequency": 0.1
+      }
+    }
+  },
+  "HardwareFilters": "n/a",
+  "RecordingDuration": 3149.0,
   "RecordingType": "continuous",
   "EEGReference": "right mastoid",
   "EEGGround": "n/a",
@@ -14,6 +24,5 @@
   "ECGChannelCount": 0,
   "EMGChannelCount": 0,
   "MiscChannelCount": 3,
-  "TriggerChannelCount": 0,
-  "ManufacturersModelName": "Enobio 32"
+  "TriggerChannelCount": 0
 }

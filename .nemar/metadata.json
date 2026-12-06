@@ -2,14 +2,11 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "EEGET-RSOD (He et al., 2025)",
-  "description": "EEGET-RSOD is a BIDS-formatted EEG dataset recorded from 38 participants during a remote sensing object detection task. The original release included simultaneous eye-tracking, but eye-tracking data are not included in this deposit. EEG was acquired with a 32-channel Neuroelectrics Enobio system at 500 Hz, plus three accelerometer channels. This deposit is a signal-identical BIDS conversion of the upstream figshare release, retaining raw trigger markers as events.",
-  "methods_description": "Raw EDF+ recordings were acquired with a Neuroelectrics Enobio 32 (32 10-20 EEG channels referenced to the right mastoid, 500 Hz, plus 3 accelerometer channels). Recordings were converted to BIDS with MNE-BIDS without filtering or altering signal values, and header dates were reset for de-identification. Trigger markers were preserved as events.",
+  "description": "EEGET-RSOD is the EEG part of a simultaneous EEG and eye-tracking dataset for remote sensing object detection: 38 participants, one raw EDF+ recording each (24.34 hours in total), recorded with a Neuroelectrics Enobio 32 at 500 Hz while participants searched for airplanes in remote sensing images. The eye-tracking recordings of the upstream release are not part of this deposit.",
+  "methods_description": "Raw EDF+ recordings (32 EEG channels referenced to the right mastoid and three accelerometer channels, 500 Hz) from the upstream Figshare record, version 2, are deposited unchanged except for the recording identification and start date/time fields of the EDF header, which were reset. Markers stored in the EDF+ annotations are listed as events as recorded. No filtering, re-referencing or resampling was applied during conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
-    "ICE HE": {
-      "orcid": "0000-0003-3012-0348"
-    },
     "Bing He": {
       "orcid": "0000-0003-3012-0348"
     },
@@ -25,9 +22,6 @@
     },
     {
       "term": "electroencephalography"
-    },
-    {
-      "term": "eye tracking"
     },
     {
       "term": "object detection"

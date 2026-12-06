@@ -1,39 +1,39 @@
-participant_id	occupation
-sub-01	remote_sensing_expert
-sub-02	remote_sensing_expert
-sub-03	remote_sensing_expert
-sub-04	remote_sensing_expert
-sub-05	remote_sensing_expert
-sub-06	remote_sensing_expert
-sub-07	remote_sensing_expert
-sub-08	remote_sensing_expert
-sub-09	remote_sensing_expert
-sub-10	remote_sensing_expert
-sub-11	remote_sensing_expert
-sub-12	remote_sensing_expert
-sub-13	remote_sensing_expert
-sub-14	remote_sensing_expert
-sub-15	remote_sensing_expert
-sub-16	remote_sensing_expert
-sub-17	remote_sensing_expert
-sub-18	remote_sensing_expert
-sub-19	remote_sensing_expert
-sub-20	remote_sensing_expert
-sub-21	remote_sensing_expert
-sub-22	remote_sensing_expert
-sub-23	remote_sensing_expert
-sub-24	remote_sensing_expert
-sub-25	remote_sensing_expert
-sub-26	remote_sensing_expert
-sub-27	remote_sensing_expert
-sub-28	remote_sensing_expert
-sub-29	remote_sensing_expert
-sub-30	remote_sensing_expert
-sub-31	remote_sensing_expert
-sub-32	remote_sensing_expert
-sub-33	remote_sensing_expert
-sub-34	remote_sensing_expert
-sub-35	remote_sensing_expert
-sub-36	remote_sensing_expert
-sub-37	remote_sensing_expert
-sub-38	remote_sensing_expert
+participant_id	sex	age	education_level	occupation
+sub-01	F	21	undergraduate student	remote_sensing_expert
+sub-02	F	21	undergraduate student	remote_sensing_expert
+sub-03	F	21	undergraduate student	remote_sensing_expert
+sub-04	M	26	master student	remote_sensing_expert
+sub-05	F	24	master student	remote_sensing_expert
+sub-06	M	25	master student	remote_sensing_expert
+sub-07	M	26	master student	remote_sensing_expert
+sub-08	M	25	master student	remote_sensing_expert
+sub-09	F	20	undergraduate student	remote_sensing_expert
+sub-10	M	20	undergraduate student	remote_sensing_expert
+sub-11	M	20	undergraduate student	remote_sensing_expert
+sub-12	M	21	undergraduate student	remote_sensing_expert
+sub-13	M	27	master student	remote_sensing_expert
+sub-14	M	25	master student	remote_sensing_expert
+sub-15	F	19	undergraduate student	remote_sensing_expert
+sub-16	F	18	undergraduate student	remote_sensing_expert
+sub-17	F	22	master student	remote_sensing_expert
+sub-18	F	24	master student	remote_sensing_expert
+sub-19	F	21	master student	remote_sensing_expert
+sub-20	F	22	master student	remote_sensing_expert
+sub-21	F	20	undergraduate student	remote_sensing_expert
+sub-22	F	20	undergraduate student	remote_sensing_expert
+sub-23	F	21	undergraduate student	remote_sensing_expert
+sub-24	M	21	undergraduate student	remote_sensing_expert
+sub-25	M	25	master student	remote_sensing_expert
+sub-26	F	24	master student	remote_sensing_expert
+sub-27	F	21	undergraduate student	remote_sensing_expert
+sub-28	M	24	master student	remote_sensing_expert
+sub-29	M	24	master student	remote_sensing_expert
+sub-30	M	24	master student	remote_sensing_expert
+sub-31	F	24	master student	remote_sensing_expert
+sub-32	M	25	master student	remote_sensing_expert
+sub-33	M	25	master student	remote_sensing_expert
+sub-34	F	18	undergraduate student	remote_sensing_expert
+sub-35	M	23	master student	remote_sensing_expert
+sub-36	F	22	master student	remote_sensing_expert
+sub-37	F	23	master student	remote_sensing_expert
+sub-38	F	24	master student	remote_sensing_expert

@@ -1,3 +1,11 @@
+1.0.3 2026-12-06
+  - README rewritten in full: upstream title, version and DOI, participant count against the paper (40 recruited, D01 and D02 excluded upstream), task description, what the EDF headers carry and which header fields were reset, what was left out (eye-tracking logs and the other upstream files).
+  - Markers: the `value` column of every events.tsv now equals the number in the recorded annotation text 'Trigger#n' (it had been numbered by order of appearance in each recording and disagreed with `trial_type` in 257 of 845 rows). events.json describes only what the paper and the upstream eye-tracking logs document.
+  - EEG sidecars: TaskDescription and Instructions from the paper, RecordingDuration taken from the EDF header, the EDF prefilter text 'HP:0.1Hz' recorded as SoftwareFilters.
+  - participants.tsv: sex, age and educational level from Table 1 of the paper added; participants.json describes the columns.
+  - EthicsApprovals now holds the paper's sentence without the added source note; HowToAcknowledge and ReferencesAndLinks name the versioned DOI and the paper.
+  - Removed code/events_code_table.json (superseded by events.json) and rewrote sourcedata/README.
+
 1.0.2 2026-12-06
   - Deduplicate Authors ('Bing He'), add Neuroelectrics Manufacturer and mm/s2 accelerometer units with true EDF prefilter metadata, document Trigger#1..#5 in events.json, and document EDF date anonymization and 40->38 D01/D02 exclusion in README.
 
