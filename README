@@ -8,7 +8,8 @@ This NEMAR deposit contains only the EEG part of that release: 38 participants, 
 
 ## Source and citation
 
-- Upstream title: "EEGET-RSOD". The `Name` of this dataset adds the first author and year ("He et al., 2025") because the upstream title is shorter than 25 characters.
+- Upstream title: EEGET-RSOD
+- Name of this dataset: the `Name` adds the first author and year ("He et al., 2025") to the upstream title because that title is shorter than 25 characters.
 - Upstream record: Figshare, version 2, https://figshare.com/articles/dataset/EEGET-RSOD/26943565/2, doi:10.6084/m9.figshare.26943565.v2 (published 2025-09-14). This is the version converted here. Figshare later published version 3 (2026-10-14); its file list differs from version 2 only in `EEG_clean data.zip`, and `EEG.zip`, the only upstream file converted here, has the same size and MD5 checksum in both versions.
 - Associated paper: Bing He, Hongqiang Zhang, Tong Qin, Bowen Shi, Qiao Wang and Weihua Dong, "A simultaneous EEG and eye-tracking dataset for remote sensing object detection", Scientific Data 12 (2025), https://doi.org/10.1038/s41597-025-04995-w. The authors listed in `dataset_description.json` are the six authors of this paper; the Figshare record itself lists a single creator, "ICE HE".
 - Please cite both the Figshare record (doi:10.6084/m9.figshare.26943565.v2) and the paper.
@@ -44,7 +45,7 @@ This NEMAR deposit contains only the EEG part of that release: 38 participants, 
 
 ## What was left out
 
-The upstream record has nine files. Only `EEG.zip` (38 raw EDF+ recordings) was converted. Not converted and not part of this deposit: the 38 eye-tracking logs (`ET.zip`, SMI RED250 eye tracker at 250 Hz, text files with gaze, pupil, fixation, saccade and blink data) and `ET_clip.zip` (a second eye-tracking archive that the paper does not describe), the preprocessed EEG (`EEG_clean data.zip`), the gaze heatmaps (`Heatmap.zip`), the 1,000 stimulus images (`Stimuli.zip`), the object label files (`label.zip`), the time-synchronisation table (`Time Synchronization Data.xlsx`) and the PDF of the paper. They remain available from the Figshare record above. Because the eye-tracking data are not in the tree, the hours stated here count the EEG recordings only and nothing is counted twice.
+The upstream record has nine files. Only `EEG.zip` (38 raw EDF+ recordings) was converted. Not converted and not part of this deposit: the 38 eye-tracking logs (`ET.zip`, SMI RED250 eye tracker at 250 Hz, text files with gaze, pupil, fixation, saccade and blink data) and `ET_clip.zip` (a second eye-tracking archive that the paper does not describe), the preprocessed EEG (`EEG_clean data.zip`), the gaze heatmaps (`Heatmap.zip`), the 1,000 stimulus images (`Stimuli.zip`), the object label files (`label.zip`), the time-synchronisation table (`Time Synchronization Data.xlsx`) and the PDF of the paper. They remain available from the Figshare record above. The eye-tracking logs were not converted because the header of every log carries a free-text description field, filled in for all 38 participants, and the recording date; converting them would first require anonymising those fields. Because the eye-tracking data are not in the tree, the hours stated here count the EEG recordings only and nothing is counted twice.
 
 ## Other files in this tree
 
