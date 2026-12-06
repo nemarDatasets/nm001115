@@ -1,6 +1,6 @@
 {
   "TaskName": "objectdetection",
-  "Manufacturer": "n/a",
+  "Manufacturer": "Neuroelectrics",
   "PowerLineFrequency": 50.0,
   "SamplingFrequency": 500.0,
   "SoftwareFilters": "n/a",
@@ -15,5 +15,5 @@
   "EMGChannelCount": 0,
   "MiscChannelCount": 3,
   "TriggerChannelCount": 0,
-  "ManufacturersModelName": "Neuroelectrics Enobio 32"
+  "ManufacturersModelName": "Enobio 32"
 }

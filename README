@@ -6,15 +6,15 @@ BIDS (raw) EEG dataset: EEGET-RSOD (He et al., 2025). This deposit contains 38 p
 
 ## Scope and conversion
 
-Converted all 38 raw EDF+ EEG recordings from `EEG.zip` of the upstream v2 release (https://figshare.com/articles/dataset/EEGET-RSOD/26943565/2, doi:10.6084/m9.figshare.26943565.v2) to BIDS EEG (`DatasetType`: `raw`) using MNE-BIDS (`0.20.0`) without altering the underlying signal values. Sidecar sampling frequency: 500.0 Hz (32 10-20 EEG channels referenced to right mastoid plus 3 auxiliary accelerometer MISC channels = 35 channels). Upstream preprocessed derivatives (`EEG_clean data.zip`), eye-tracking data, stimulus images, saliency maps, and object annotations were not included; see the pinned source DOI above for those companion files.
+Converted all 38 raw EDF+ EEG recordings from `EEG.zip` of the upstream v2 release (https://figshare.com/articles/dataset/EEGET-RSOD/26943565/2, doi:10.6084/m9.figshare.26943565.v2) to BIDS EEG (`DatasetType`: `raw`) using MNE-BIDS (`0.20.0`) without filtering or altering the underlying signal values. Per PMC12006373 Table 1, 40 participants were originally recruited and 2 participants (`D01` and `D02`) were excluded upstream due to low eye-tracking sampling rates, leaving 38 participants in `EEG.zip` and this BIDS deposit. Sidecar sampling frequency: 500.0 Hz (32 10-20 EEG channels referenced to right mastoid with EDF prefilter `HP:0.1Hz`, plus 3 accelerometer `MISC` channels `X, Y, Z` in `mm/s2` = 35 channels). For de-identification, all EDF+ header dates/times were reset to `01.01.85` / `00.00.00` and `acq_time` was set to `n/a` in `*_scans.tsv`. Upstream preprocessed derivatives (`EEG_clean data.zip`), raw eye-tracking logs (`ET/`), `Time Synchronization Data.xlsx`, stimulus images, saliency maps, and object annotations were excluded; see the pinned source DOI above.
 
 ## Event labels
 
-The `*_events.tsv` files preserve the raw numeric trigger markers extracted from each EDF+ recording (`Trigger#1` to `Trigger#5`). Per PMC12006373, key `"1"` initiated a block and key `"3"` finished a block; exact channel trigger codes `Trigger#1`..`Trigger#5` are retained verbatim as recorded.
+The `*_events.tsv` files preserve the raw trigger markers extracted from each EDF+ recording (`Trigger#1` to `Trigger#5`). Cross-referencing `ET/*.txt` shows `Trigger#3` corresponds to `UE-keypress NumPad3` (block start after `testtext.rtf`), `Trigger#4` corresponds to `UE-keypress NumPad4` (block end after `testend.rtf`), `Trigger#5` corresponds to `UE-keypress NumPad5` (around `guidetext.rtf`/`RichText.rtf`), and `Trigger#1`/`Trigger#2` represent pre-task synchronization markers (`events.json` documents each code).
 
 ## Citation and contact
 
-ICE HE, Bing He, Hongqiang Zhang, Tong Qin, Bowen Shi, Qiao Wang, Weihua Dong. "EEGET-RSOD". https://figshare.com/articles/dataset/EEGET-RSOD/26943565/2 (doi:10.6084/m9.figshare.26943565.v2). Associated paper: https://doi.org/10.1038/s41597-025-04995-w. This deposit is a signal-identical BIDS conversion of that release.
+Bing He, Hongqiang Zhang, Tong Qin, Bowen Shi, Qiao Wang, Weihua Dong. "EEGET-RSOD". https://figshare.com/articles/dataset/EEGET-RSOD/26943565/2 (doi:10.6084/m9.figshare.26943565.v2). Associated paper: https://doi.org/10.1038/s41597-025-04995-w. This deposit is a signal-identical BIDS conversion of that release.
 
 References
 ----------
@@ -24,9 +24,9 @@ Pernet, C. R., Appelhoff, S., Gorgolewski, K. J., Flandin, G., Phillips, C., Del
 
 ## Licence and ethics status (2026-12-06)
 
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Licence recorded for this deposit: CC-BY-4.0 (matching the DataCite metadata licence of doi:10.6084/m9.figshare.26943565).
 - Ethics approvals recorded in dataset_description.json: This study was approved by the Ethics Committee of Beijing Normal University (No: 20221024111). (PMC12006373, Ethics statement)
 
 ## At a glance
 
-- 38 participant(s); 38 EEG recording(s); task(s): objectdetection; device (sidecar): Neuroelectrics Enobio 32; sampling 500.0 Hz; total measured duration 24.34 hours (38 EDF files).
+- 38 participant(s); 38 EEG recording(s); task(s): objectdetection; device: Neuroelectrics Enobio 32; sampling 500.0 Hz; total measured duration 24.34 hours (38 EDF files).

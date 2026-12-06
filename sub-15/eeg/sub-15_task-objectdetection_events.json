@@ -1,19 +1,24 @@
 {
-    "onset": {
-        "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
-        "Units": "s"
-    },
-    "duration": {
-        "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
-        "Units": "s"
-    },
-    "sample": {
-        "Description": "The event onset time in number of sampling points.First sample is 0."
-    },
-    "value": {
-        "Description": "The event code (also known as trigger code or event ID) associated with the event."
-    },
-    "trial_type": {
-        "Description": "The type, category, or name of the event."
+  "onset": {
+    "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
+    "Units": "s"
+  },
+  "sample": {
+    "Description": "The event onset time in number of sampling points.First sample is 0."
+  },
+  "value": {
+    "Description": "The event code (also known as trigger code or event ID) associated with the event."
+  },
+  "trial_type": {
+    "Description": "Synchronization and block event markers extracted from EDF+ annotations; block start/end and instruction keypresses cross-referenced against ET/*.txt.",
+    "Levels": {
+      "Trigger#3": "Block start marker corresponding to NumPad3 keypress (`UE-keypress NumPad3` following `testtext.rtf` in `ET/*.txt`)",
+      "Trigger#4": "Block end marker corresponding to NumPad4 keypress (`UE-keypress NumPad4` following `testend.rtf` in `ET/*.txt`)",
+      "Trigger#5": "Instruction / pre-task transition marker corresponding to NumPad5 keypress (`UE-keypress NumPad5` around `guidetext.rtf` / `RichText.rtf` in `ET/*.txt`)"
     }
+  }
 }

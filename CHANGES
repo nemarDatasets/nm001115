@@ -1,3 +1,6 @@
+1.0.2 2026-12-06
+  - Deduplicate Authors ('Bing He'), add Neuroelectrics Manufacturer and mm/s2 accelerometer units with true EDF prefilter metadata, document Trigger#1..#5 in events.json, and document EDF date anonymization and 40->38 D01/D02 exclusion in README.
+
 1.0.1 2026-12-06
   - Update Name to 'EEGET-RSOD (He et al., 2025)' for short-title compliance, pin source DOI '10.6084/m9.figshare.26943565.v2', and add converted scope and event provenance in README.
 
