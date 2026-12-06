@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "EEGET-RSOD (He et al., 2025)",
-  "description": "A BIDS conversion of simultaneous EEG and eye-tracking recordings collected while 38 participants performed a remote sensing object detection task. The deposit contains raw EDF+ EEG recordings (32 channels at 500 Hz plus accelerometer channels) with trigger-based events, converted without altering signal values. Preprocessed derivatives, eye-tracking data, stimuli, saliency maps and annotations remain in the upstream release.",
-  "methods_description": "EEG was recorded with a Neuroelectrics Enobio 32 system at 500 Hz, using 32 10-20 channels referenced to the right mastoid and 3 auxiliary accelerometer channels. Participants performed a remote sensing object detection task in blocks started and ended by key presses. Raw EDF+ files were converted to BIDS using MNE-BIDS, and the trigger markers (Trigger#1 to Trigger#5) were preserved verbatim.",
+  "description": "EEGET-RSOD is a BIDS-formatted EEG dataset recorded from 38 participants during a remote sensing object detection task. The original release included simultaneous eye-tracking, but eye-tracking data are not included in this deposit. EEG was acquired with a 32-channel Neuroelectrics Enobio system at 500 Hz, plus three accelerometer channels. This deposit is a signal-identical BIDS conversion of the upstream figshare release, retaining raw trigger markers as events.",
+  "methods_description": "Raw EDF+ recordings were acquired with a Neuroelectrics Enobio 32 (32 10-20 EEG channels referenced to the right mastoid, 500 Hz, plus 3 accelerometer channels). Recordings were converted to BIDS with MNE-BIDS without filtering or altering signal values, and header dates were reset for de-identification. Trigger markers were preserved as events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,7 +24,10 @@
       "term": "EEG"
     },
     {
-      "term": "Eye tracking"
+      "term": "electroencephalography"
+    },
+    {
+      "term": "eye tracking"
     },
     {
       "term": "object detection"
@@ -33,7 +36,10 @@
       "term": "remote sensing"
     },
     {
-      "term": "visual attention"
+      "term": "visual search"
+    },
+    {
+      "term": "accelerometer"
     }
   ],
   "related_identifiers": [
@@ -88,5 +94,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "2e429ec51f8b4e9fb24d2f22e8998fb327f976f2fce7fbffff44493d5daf9443"
+  "source_hash": "3fd8abe6b7de50a1a689472f5abf8a819c872e5f2e0fd246fa2c1dbdd8edb9ba"
 }
