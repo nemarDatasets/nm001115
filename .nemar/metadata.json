@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEGET-RSOD (He et al., 2025)",
-  "description": "EEGET-RSOD is a simultaneous EEG and eye-tracking dataset for remote sensing object detection. This BIDS deposit contains the EEG portion only: 32-channel Enobio recordings from 38 remote sensing experts who searched for airplanes in 1,000 remote sensing images under a 3-second viewing limit. The dataset supports research on human visual attention, cognitive processing of images at the level of brain activity, and machine learning for remote sensing interpretation.",
-  "methods_description": "EEG was recorded with a Neuroelectrics Enobio 32 system (32 silver chloride gel electrodes, 10-20 placement, right mastoid reference, 500 Hz sampling, impedance below 5 kOhm) together with three accelerometer channels. After a 13-point eye-tracking calibration and keypress training, participants viewed five blocks of 100 images, each shown for 3,000 ms and separated by a 500 ms grayscale image. They searched for and fixated on all airplanes. Keyboard markers were stored in the EDF+ annotation channel to align the EEG with the eye-tracking recordings.",
+  "description": "EEGET-RSOD is a simultaneous EEG and eye-tracking dataset for remote sensing object detection, in which 38 remote sensing experts searched for and fixated on airplanes in remote sensing images shown for a limited time. This NEMAR/BIDS deposit contains only the EEG part: 38 recordings (about 24.3 hours) collected with a 32-channel Neuroelectrics Enobio system, with accelerometer channels and keypress markers. The data support research on human visual attention, cognitive processing of images at the level of brain activity, and the improvement of machine learning models for remote sensing interpretation.",
+  "methods_description": "Participants completed a 13-point eye-tracking calibration and keypress training, then viewed five blocks of 100 remote sensing images, each shown for 3,000 ms and separated by a 500 ms grayscale image. EEG was recorded with a Neuroelectrics Enobio 32 (32 Ag/AgCl gel electrodes, 10-20 system, right mastoid reference, 500 Hz, impedance below 5 kOhm). Recordings are stored as EDF+ with a 0.1 Hz high-pass prefilter and keyboard-input event markers.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -78,5 +78,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "5e474147666e3c73520889c7042f96ca05495af377d3d812ab89b8fd1bfe17ee"
+  "source_hash": "0552f338af20a589b9d3f71d8b7b4b78177213e13f50e2ffcb87b525412f5f3e"
 }
