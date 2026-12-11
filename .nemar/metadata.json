@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEGET-RSOD (EEG-only subset)",
-  "description": "EEGET-RSOD is a simultaneous EEG and eye-tracking dataset for remote sensing object detection, in which 38 remote sensing experts searched for and fixated on airplanes in remote sensing images shown for a limited time. This NEMAR/BIDS deposit contains only the EEG part: 38 recordings (about 24.3 hours) collected with a 32-channel Neuroelectrics Enobio system, with accelerometer channels and keypress markers. The data support research on human visual attention, cognitive processing of images at the level of brain activity, and the improvement of machine learning models for remote sensing interpretation.",
-  "methods_description": "Participants completed a 13-point eye-tracking calibration and keypress training, then viewed five blocks of 100 remote sensing images, each shown for 3,000 ms and separated by a 500 ms grayscale image. EEG was recorded with a Neuroelectrics Enobio 32 (32 Ag/AgCl gel electrodes, 10-20 system, right mastoid reference, 500 Hz, impedance below 5 kOhm). Recordings are stored as EDF+ with a 0.1 Hz high-pass prefilter and keyboard-input event markers.",
+  "description": "EEGET-RSOD is a simultaneous EEG and eye-tracking dataset for remote sensing object detection. This EEG-only subset contains 32-channel EEG recordings (plus three accelerometer channels) from 38 remote sensing experts who searched for airplanes in 1,000 remote sensing images under a time limit. It supports research on human visual attention, visual search, and cognitive processing of remote sensing imagery at the level of brain activity.",
+  "methods_description": "EEG was recorded with a Neuroelectrics Enobio 32 system (32 silver chloride gel electrodes, 10-20 placement, right mastoid reference, 500 Hz sampling rate, impedance below 5 kOhm). Participants completed a 13-point eye-tracking calibration and keypress training, then viewed five blocks of 100 remote sensing images (3,000 ms each, with 500 ms grayscale images between). They searched for and fixated on all airplanes in each image. Recordings are stored as EDF+ with keyboard-input markers.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,6 +19,9 @@
   "keywords": [
     {
       "term": "EEG"
+    },
+    {
+      "term": "eye tracking"
     },
     {
       "term": "remote sensing"
@@ -68,7 +71,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "0552f338af20a589b9d3f71d8b7b4b78177213e13f50e2ffcb87b525412f5f3e"
+  "source_hash": "fc1e1f39ef2b7446da22728b5d21fd2d8a33b014b73751ff8e5fe70fc5c119dc"
 }
