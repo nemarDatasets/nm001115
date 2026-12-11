@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "EEGET-RSOD (He et al., 2025)",
+  "title": "EEGET-RSOD (EEG-only subset)",
   "description": "EEGET-RSOD is a simultaneous EEG and eye-tracking dataset for remote sensing object detection, in which 38 remote sensing experts searched for and fixated on airplanes in remote sensing images shown for a limited time. This NEMAR/BIDS deposit contains only the EEG part: 38 recordings (about 24.3 hours) collected with a 32-channel Neuroelectrics Enobio system, with accelerometer channels and keypress markers. The data support research on human visual attention, cognitive processing of images at the level of brain activity, and the improvement of machine learning models for remote sensing interpretation.",
   "methods_description": "Participants completed a 13-point eye-tracking calibration and keypress training, then viewed five blocks of 100 remote sensing images, each shown for 3,000 ms and separated by a 500 ms grayscale image. EEG was recorded with a Neuroelectrics Enobio 32 (32 Ag/AgCl gel electrodes, 10-20 system, right mastoid reference, 500 Hz, impedance below 5 kOhm). Recordings are stored as EDF+ with a 0.1 Hz high-pass prefilter and keyboard-input event markers.",
   "license": "CC-BY-4.0",
@@ -21,9 +21,6 @@
       "term": "EEG"
     },
     {
-      "term": "eye tracking"
-    },
-    {
       "term": "remote sensing"
     },
     {
@@ -37,11 +34,6 @@
     }
   ],
   "related_identifiers": [
-    {
-      "identifier": "10.6084/m9.figshare.26943565",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
     {
       "identifier": "10.1038/s41597-025-04995-w",
       "identifier_type": "DOI",

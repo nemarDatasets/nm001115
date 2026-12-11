@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `EEGET-RSOD`.
+Automated signal quality and feasibility summary for `EEGET-RSOD (EEG-only subset)`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG

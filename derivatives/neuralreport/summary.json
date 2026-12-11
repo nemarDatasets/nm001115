@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-04T03:07:12+00:00",
   "dataset_id": "bids",
-  "dataset_title": "EEGET-RSOD",
+  "dataset_title": "EEGET-RSOD (EEG-only subset)",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
   "tier": "light",

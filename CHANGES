@@ -1,3 +1,7 @@
+1.0.4 2026-12-11
+  - Metadata-only revision answering NEMAR review UID 222528: set Name, README heading, .nemar/metadata.json title and NeuralReport title to 'EEGET-RSOD (EEG-only subset)' so the catalog title states that only the EEG subset is deposited, while keeping the upstream title 'EEGET-RSOD', versioned DOI 10.6084/m9.figshare.26943565.v2 (Version 2), Figshare creator credit ('ICE HE') and paper author credits separate in the citation.
+  - Added explicit Version '2' to SourceDatasets and added .gitattributes keeping text, JSON, TSV and Markdown files in regular Git. No recordings changed.
+
 1.0.3 2026-12-06
   - README rewritten in full: upstream title, version and DOI, participant count against the paper (40 recruited, D01 and D02 excluded upstream), task description, what the EDF headers carry and which header fields were reset, what was left out (eye-tracking logs and the other upstream files).
   - Markers: the `value` column of every events.tsv now equals the number in the recorded annotation text 'Trigger#n' (it had been numbered by order of appearance in each recording and disagreed with `trial_type` in 257 of 845 rows). events.json describes only what the paper and the upstream eye-tracking logs document.
