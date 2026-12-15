@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "EEGET-RSOD (EEG-only subset)",
-  "description": "EEGET-RSOD is a simultaneous EEG and eye-tracking dataset for remote sensing object detection. This EEG-only subset contains 32-channel Enobio recordings, sampled at 500 Hz, from 38 remote sensing experts who searched for airplanes in remote sensing images shown for 3 seconds each. The eye-tracking recordings are not included. The dataset supports research on human visual attention, cognitive processes in image interpretation, and machine learning for remote sensing.",
-  "methods_description": "EEG was recorded with a Neuroelectrics Enobio 32 system (32 Ag/AgCl gel electrodes, 10-20 system, right mastoid reference, 500 Hz, impedance below 5 kOhm), together with three accelerometer channels. Participants completed a 13-point eye-tracking calibration and keypress training, then viewed five blocks of 100 remote sensing images (3000 ms each, with a 500 ms grayscale image between them) while searching for airplanes. Markers from keyboard input are stored in the EDF+ annotation channel.",
+  "title": "EEGET-RSOD (He et al., 2025)",
+  "description": "EEGET-RSOD is a simultaneous EEG and eye-tracking dataset for remote sensing object detection. This BIDS deposit contains only the EEG recordings of 38 remote sensing experts, about 24.3 hours in total, who searched for and fixated on airplanes in remote sensing images shown for 3 seconds each. The data support research on human visual attention and cognitive processes in image interpretation, and can help improve machine learning models for remote sensing interpretation.",
+  "methods_description": "EEG was recorded with a 32-channel Neuroelectrics Enobio system (10-20 montage, right mastoid reference, 500 Hz sampling rate, impedance below 5 kOhm). Each participant completed a 13-point eye-tracking calibration and keypress training, then viewed five blocks of 100 remote sensing images, each shown for 3,000 ms with a 500 ms grayscale image between images. Data are stored as EDF+ files with keyboard-input markers as events and three accelerometer channels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -74,5 +74,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "83e9233b222e3a8e634d44835c78495b88a1e490b051718956b037a60abfffe7"
+  "source_hash": "c8a01f2c76db7c5345025921edad722479462795cfd37711b119ae3ae360e75c"
 }
