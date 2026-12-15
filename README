@@ -1,4 +1,4 @@
-# EEGET-RSOD (EEG-only subset)
+# EEGET-RSOD (He et al., 2025)
 
 ## What this dataset is
 
@@ -9,7 +9,7 @@ This NEMAR deposit contains only the EEG part of that release: 38 participants, 
 ## Source and citation
 
 - Upstream title: EEGET-RSOD
-- Name of this dataset: `EEGET-RSOD (EEG-only subset)`, labelling this NEMAR BIDS conversion as the EEG-only subset so the catalog title does not imply that the omitted eye-tracking logs are included, while keeping the upstream source title `EEGET-RSOD` and versioned DOI `10.6084/m9.figshare.26943565.v2` separate in the citation.
+- Name of this dataset: `EEGET-RSOD (He et al., 2025)`, matching the upstream Figshare dataset title `EEGET-RSOD` with author-year attribution (`He et al., 2025`). Only the EEG recordings from version 2 (`10.6084/m9.figshare.26943565.v2`) are included in this BIDS conversion; the eye-tracking logs are omitted as documented below.
 - Upstream record: Figshare, version 2, https://figshare.com/articles/dataset/EEGET-RSOD/26943565/2, doi:10.6084/m9.figshare.26943565.v2 (published 2025-09-14). This is the version converted here. Figshare later published version 3 (2026-10-14); its file list differs from version 2 only in `EEG_clean data.zip`, and `EEG.zip`, the only upstream file converted here, has the same size and MD5 checksum in both versions.
 - Associated paper: Bing He, Hongqiang Zhang, Tong Qin, Bowen Shi, Qiao Wang and Weihua Dong, "A simultaneous EEG and eye-tracking dataset for remote sensing object detection", Scientific Data 12 (2025), https://doi.org/10.1038/s41597-025-04995-w. The authors listed in `dataset_description.json` are the six authors of this paper; the Figshare record itself lists a single creator, "ICE HE".
 - Please cite both the Figshare record (doi:10.6084/m9.figshare.26943565.v2) and the paper.

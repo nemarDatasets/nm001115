@@ -1,4 +1,7 @@
-1.0.5	2026-12-15
+1.0.6 2026-12-15
+  - Restored upstream dataset title with author-year (EEGET-RSOD (He et al., 2025)) in Name, README heading, and NeuralReport derivatives per automated review feedback (UID 223563, 224907).
+
+1.0.5 2026-12-15
   - Update metadata date.
 
 1.0.4 2026-12-11
