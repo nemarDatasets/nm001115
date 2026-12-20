@@ -1,5 +1,5 @@
 {
-  "Name": "EEGET-RSOD (He et al., 2025)",
+  "Name": "EEGET-RSOD (figshare:26943565)",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
   "Authors": [
@@ -25,7 +25,7 @@
     }
   ],
   "License": "CC-BY-4.0",
-  "Version": "1.0.7",
+  "Version": "1.0.8",
   "EthicsApprovals": [
     "This study was approved by the Ethics Committee of Beijing Normal University (No: 20221024111)."
   ],

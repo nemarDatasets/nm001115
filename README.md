@@ -1,15 +1,15 @@
-# EEGET-RSOD (He et al., 2025)
+# EEGET-RSOD (figshare:26943565)
 
 ## What this dataset is
 
 EEGET-RSOD is a simultaneous electroencephalography (EEG) and eye-tracking dataset for remote sensing object detection. The upstream record describes it as follows: "We introduce the EEGET-RSOD, a simultaneous electroencephalography (EEG) and eye-tracking dataset for remote sensing object detection. This dataset contains EEG and eye-tracking data when 38 remote sensing experts located specific objects in 1,000 remote sensing images within a limited time frame. This task reflects the typical cognitive processes associated with human visual search and object identification in remote sensing imagery. To our knowledge, EEGET-RSOD is the first publicly available dataset to offer synchronized eye-tracking and EEG data for remote sensing images. We believe that this dataset can not only serve to improve the performance of machine learning models across a variety of tasks related to remote sensing interpretation, but will also contribute to advancing research in the broader areas, such as human visual attention and cognitive process of image at the level of brain activity and eye-movement."
 
-This NEMAR deposit contains only the EEG part of that release: 38 participants, 38 EEG recordings (one EDF+ file per participant, 24.34 hours in total), one task. The eye-tracking recordings of the same sessions are not part of this deposit (see "What was left out").
+This NEMAR deposit contains only the EEG part of that release: 38 subjects, 38 EDF+ EEG recordings (one per subject), 35 channels per recording, sampled at 500 Hz, with 24.34 hours in total, and one task. The eye-tracking recordings of the same sessions are not part of this deposit (see "What was left out").
 
 ## Source and citation
 
 - Upstream title: EEGET-RSOD
-- Name of this dataset: `EEGET-RSOD (He et al., 2025)`, matching the upstream Figshare dataset title `EEGET-RSOD` with author-year attribution (`He et al., 2025`). Only the EEG recordings from version 2 (`10.6084/m9.figshare.26943565.v2`) are included in this BIDS conversion; the eye-tracking logs are omitted as documented below.
+- Name of this dataset: `EEGET-RSOD (figshare:26943565)`, matching the upstream Figshare dataset title `EEGET-RSOD` with the standard NEMAR Figshare identifier suffix. Only the EEG recordings from version 2 (`10.6084/m9.figshare.26943565.v2`) are included in this BIDS conversion; the eye-tracking logs are omitted as documented below.
 - Upstream record: Figshare, version 2, https://figshare.com/articles/dataset/EEGET-RSOD/26943565/2, doi:10.6084/m9.figshare.26943565.v2 (published 2025-09-14). This is the version converted here. Figshare later published version 3 (2026-10-14); its file list differs from version 2 only in `EEG_clean data.zip`, and `EEG.zip`, the only upstream file converted here, has the same size and MD5 checksum in both versions.
 - Associated paper: Bing He, Hongqiang Zhang, Tong Qin, Bowen Shi, Qiao Wang and Weihua Dong, "A simultaneous EEG and eye-tracking dataset for remote sensing object detection", Scientific Data 12 (2025), https://doi.org/10.1038/s41597-025-04995-w. The authors listed in `dataset_description.json` are the six authors of this paper; the Figshare record itself lists a single creator, "ICE HE".
 - Please cite both the Figshare record (doi:10.6084/m9.figshare.26943565.v2) and the paper.
@@ -59,7 +59,9 @@ The upstream record has nine files. Only `EEG.zip` (38 raw EDF+ recordings) was 
 
 ## File Organization
 
-- `dataset_description.json`, `participants.tsv`, `participants.json`, `CHANGES`, `LICENSE`, `README.md`
-- `sub-*/eeg/`: 38 subject directories, each containing one EDF+ recording (`_eeg.edf`) and BIDS sidecars (`_eeg.json`, `_channels.tsv`, `_events.tsv`)
+- Root files: `.bidsignore`, `.gitattributes`, `.gitignore`, `CHANGES`, `LICENSE`, `README.md`, `dataset_description.json`, `participants.json`, and `participants.tsv`
+- `.github/workflows/`: `bids-validation.yml` and `pr-merge.yml` and `version-check.yml`
+- `.nemar/metadata.json`: NEMAR repository metadata
+- `sub-01/` through `sub-38/`: each contains one `sub-NN_scans.tsv` and an `eeg/` directory with one EDF+ recording (`sub-NN_task-objectdetection_eeg.edf`) and its BIDS sidecars (`*_eeg.json`, `*_channels.tsv`, `*_events.json`, and `*_events.tsv`)
 - `sourcedata/README`: upstream Figshare archive inventory
-- `derivatives/neuralreport/`: NeuralReport QC outputs shipped with this release
+- `derivatives/neuralreport/`: `README.md`, `dataset_description.json`, `report.html`, and `summary.json` NeuralReport QC outputs shipped with this release
