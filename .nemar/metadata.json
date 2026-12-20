@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "EEGET-RSOD (He et al., 2025)",
-  "description": "EEGET-RSOD is a simultaneous EEG and eye-tracking dataset for remote sensing object detection. This BIDS deposit contains only the EEG portion: 38 remote sensing experts, each recorded for one session (24.34 hours in total). While searching for airplanes in remote sensing images shown for 3 seconds each, participants wore a 32-channel Enobio system. The dataset can support research on human visual attention, cognitive processes in image interpretation, and machine learning for remote sensing.",
-  "methods_description": "EEG was recorded with a Neuroelectrics Enobio 32 (32 Ag/AgCl gel electrodes, 10-20 system, right mastoid reference, 500 Hz, impedance below 5 kOhm). It also captured three accelerometer channels. Participants completed a 13-point eye-tracking calibration and keypress training. They then viewed five blocks of 100 remote sensing images, each shown for 3,000 ms and separated by a 500 ms grayscale image, and searched for airplanes. Raw EDF+ recordings were converted to BIDS with MNE-BIDS, and the recording dates in the headers were anonymized.",
+  "title": "EEGET-RSOD (figshare:26943565)",
+  "description": "EEGET-RSOD is a simultaneous EEG and eye-tracking dataset for remote sensing object detection. This BIDS deposit contains the EEG recordings of 38 remote sensing experts who searched for airplanes in remote sensing images under a time limit. The task reflects the cognitive processes of human visual search and object identification, and the data can support research on human visual attention and on machine learning for remote sensing interpretation.",
+  "methods_description": "EEG was recorded with a Neuroelectrics Enobio 32 system (32 Ag/AgCl gel electrodes, 10-20 placement, right mastoid reference, 500 Hz sampling, impedance below 5 kOhm), together with three accelerometer channels. Participants viewed five blocks of 100 remote sensing images, each shown for 3,000 ms and separated by a 500 ms grayscale image, and searched for and fixated on all airplanes. Eye-tracking was recorded simultaneously after a 13-point calibration but is not included in this deposit.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -74,5 +74,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "6aa56bafe53454b64ef7aa23aaa75bdef99a24ac94d3893a21bdceebc4fa5b5d"
+  "source_hash": "93b3d788dfabf7db8afc6511db728c4f26923a6cf5520b7e01a5357402c9b4ba"
 }
