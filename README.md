@@ -56,3 +56,10 @@ The upstream record has nine files. Only `EEG.zip` (38 raw EDF+ recordings) was 
 
 - Licence: CC-BY-4.0. The DataCite record of doi:10.6084/m9.figshare.26943565.v2 gives the rights as "Creative Commons Attribution 4.0 International" (identifier `cc-by-4.0`); the licence field of the Figshare API is empty for this record. The associated paper is published under CC BY-NC-ND 4.0, which applies to the article and not to the dataset.
 - Ethics, quoted from the Participants section of the paper (https://doi.org/10.1038/s41597-025-04995-w): "This study was approved by the Ethics Committee of Beijing Normal University (No: 20221024111)." The same sentence is the value of `EthicsApprovals` in `dataset_description.json`.
+
+## File Organization
+
+- `dataset_description.json`, `participants.tsv`, `participants.json`, `CHANGES`, `LICENSE`, `README.md`
+- `sub-*/eeg/`: 38 subject directories, each containing one EDF+ recording (`_eeg.edf`) and BIDS sidecars (`_eeg.json`, `_channels.tsv`, `_events.tsv`)
+- `sourcedata/README`: upstream Figshare archive inventory
+- `derivatives/neuralreport/`: NeuralReport QC outputs shipped with this release

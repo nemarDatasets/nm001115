@@ -1,14 +1,17 @@
-1.0.6 2026-12-15
-  - Restored upstream dataset title with author-year (EEGET-RSOD (He et al., 2025)) in Name, README heading, and NeuralReport derivatives per automated review feedback (UID 223563, 224907).
+1.0.7	2026-12-20
+	- Renamed README to README.md, added File Organization section, wrote official CC-BY-4.0 LICENSE text, and formatted CHANGES with tabs.
 
-1.0.5 2026-12-15
+1.0.6	2026-12-15
+  - Restored upstream dataset title with author-year (EEGET-RSOD (He et al., 2025)) in Name, README heading, and NeuralReport derivatives to match upstream title with author-year attribution.
+
+1.0.5	2026-12-15
   - Update metadata date.
 
-1.0.4 2026-12-11
-  - Metadata-only revision answering NEMAR review UID 222528: set Name, README heading, .nemar/metadata.json title and NeuralReport title to 'EEGET-RSOD (EEG-only subset)' so the catalog title states that only the EEG subset is deposited, while keeping the upstream title 'EEGET-RSOD', versioned DOI 10.6084/m9.figshare.26943565.v2 (Version 2), Figshare creator credit ('ICE HE') and paper author credits separate in the citation.
+1.0.4	2026-12-11
+  - Metadata-only revision updating metadata: set Name, README heading, .nemar/metadata.json title and NeuralReport title to 'EEGET-RSOD (EEG-only subset)' so the catalog title states that only the EEG subset is deposited, while keeping the upstream title 'EEGET-RSOD', versioned DOI 10.6084/m9.figshare.26943565.v2 (Version 2), Figshare creator credit ('ICE HE') and paper author credits separate in the citation.
   - Added explicit Version '2' to SourceDatasets and added .gitattributes keeping text, JSON, TSV and Markdown files in regular Git. No recordings changed.
 
-1.0.3 2026-12-06
+1.0.3	2026-12-06
   - README rewritten in full: upstream title, version and DOI, participant count against the paper (40 recruited, D01 and D02 excluded upstream), task description, what the EDF headers carry and which header fields were reset, what was left out (eye-tracking logs and the other upstream files).
   - Markers: the `value` column of every events.tsv now equals the number in the recorded annotation text 'Trigger#n' (it had been numbered by order of appearance in each recording and disagreed with `trial_type` in 257 of 845 rows). events.json describes only what the paper and the upstream eye-tracking logs document.
   - EEG sidecars: TaskDescription and Instructions from the paper, RecordingDuration taken from the EDF header, the EDF prefilter text 'HP:0.1Hz' recorded as SoftwareFilters.
@@ -16,11 +19,11 @@
   - EthicsApprovals now holds the paper's sentence without the added source note; HowToAcknowledge and ReferencesAndLinks name the versioned DOI and the paper.
   - Removed code/events_code_table.json (superseded by events.json) and rewrote sourcedata/README.
 
-1.0.2 2026-12-06
+1.0.2	2026-12-06
   - Deduplicate Authors ('Bing He'), add Neuroelectrics Manufacturer and mm/s2 accelerometer units with true EDF prefilter metadata, document Trigger#1..#5 in events.json, and document EDF date anonymization and 40->38 D01/D02 exclusion in README.
 
-1.0.1 2026-12-06
+1.0.1	2026-12-06
   - Update Name to 'EEGET-RSOD (He et al., 2025)' for short-title compliance, pin source DOI '10.6084/m9.figshare.26943565.v2', and add converted scope and event provenance in README.
 
-1.0.0 2026-12-04
+1.0.0	2026-12-04
   - Initial clean BIDS release (CC-BY-4.0) prepared from source repository.
