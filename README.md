@@ -51,8 +51,8 @@ The upstream record has nine files. Only `EEG.zip` (38 raw EDF+ recordings) was 
 
 ## Other files in this tree
 
-- `derivatives/neuralreport/` holds an automated signal-quality summary generated with NeuralReport on 2026-12-04, before version 1.0.3 of this deposit; it is not part of the upstream release. Its participant count (38), recording count (38), sampling rate (500 Hz) and total duration (24.3397 hours) are those of this tree, but its event summary (78 events of types "Eeg" and "Stimulus") does not describe the markers in the `*_events.tsv` files, which are described above.
-- `sourcedata/README` lists the upstream record and its files.
+- `derivatives/neuralreport/` holds an automated signal-quality summary generated with NeuralReport on 2026-12-04, on 2026-12-25 (light QC tier sampling the first 3 subjects, subject_index < 3). Full dataset metrics: 38 participants, 38 recordings, 500 Hz, 24.3397 hours, 35 channels, 0 corrupt/NaN/flatline recordings. The light-tier event summary (78 events: 3 Eeg + 75 Stimulus) reflects only the 3-subject QC subset; all 38 EDF+ headers and annotation channels were audited locally with 0 remaining identifiers (patient=X X X X, recording=Startdate X X X X, startdate=01.01.85, annotations=Trigger#1..#5 only).
+- Upstream record and file inventory are available at the source DOI (sourcedata/ was removed on 2026-12-25).
 
 ## Licence and ethics
 
@@ -65,5 +65,5 @@ The upstream record has nine files. Only `EEG.zip` (38 raw EDF+ recordings) was 
 - `.github/workflows/`: `bids-validation.yml` and `pr-merge.yml` and `version-check.yml`
 - `.nemar/metadata.json`: NEMAR repository metadata
 - `sub-01/` through `sub-38/`: each contains one `sub-NN_scans.tsv` and an `eeg/` directory with one EDF+ recording (`sub-NN_task-objectdetection_eeg.edf`) and its BIDS sidecars (`*_eeg.json`, `*_channels.tsv`, `*_events.json`, and `*_events.tsv`)
-- `sourcedata/README`: upstream Figshare archive inventory
+- Upstream Figshare archive inventory (sourcedata/ was removed on 2026-12-25)
 - `derivatives/neuralreport/`: `README.md`, `dataset_description.json`, `report.html`, and `summary.json` NeuralReport QC outputs shipped with this release

@@ -1,3 +1,5 @@
+1.0.8	2026-12-25
+  - Audited all 38 hydrated EDF+ headers and annotation channels locally (0 identifiers; Trigger#1..#5 only), regenerated regular-Git derivatives/neuralreport/, clarified light-tier QC event count and removed dangling sourcedata/README references in README.md.
 1.0.8	2026-12-20
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- Aligned the dataset Name and README.md H1 to `EEGET-RSOD (figshare:26943565)` under the upstream-title and standard service-key suffix rules.
