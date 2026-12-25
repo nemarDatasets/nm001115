@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEGET-RSOD (figshare:26943565)",
-  "description": "EEGET-RSOD is a simultaneous EEG and eye-tracking dataset for remote sensing object detection. This BIDS copy contains the EEG recordings of 38 remote sensing experts who searched for objects, mainly airplanes, in remote sensing images under a time limit. The dataset supports research on human visual attention and cognitive processes in image interpretation, and can help improve machine learning models for remote sensing interpretation.",
-  "methods_description": "EEG was recorded with a Neuroelectrics Enobio 32 system (32 silver chloride gel electrodes, 10-20 placement, right mastoid reference, 500 Hz sampling) along with three accelerometer channels. Participants viewed five blocks of 100 remote sensing images, each shown for 3,000 ms with a 500 ms grayscale image between images, after a 13-point eye-tracking calibration and a keypress training. Eye-tracking was recorded simultaneously but is not included in this copy.",
+  "description": "EEGET-RSOD is a simultaneous EEG and eye-tracking dataset for remote sensing object detection. This BIDS deposit contains the EEG recordings of 38 remote sensing experts, each searching for airplanes in remote sensing images shown for 3 seconds within a limited time frame. The dataset supports research on human visual attention, visual search, and cognitive processing of remote sensing imagery, and may help improve machine learning models for remote sensing interpretation.",
+  "methods_description": "EEG was recorded with a Neuroelectrics Enobio 32 system (32 Ag/AgCl gel electrodes, 10-20 system, right mastoid reference, 500 Hz, impedance below 5 kOhm) plus three accelerometer channels. Participants completed a 13-point eye-tracking calibration and keypress training, then viewed five blocks of 100 remote sensing images (3,000 ms each, with a 500 ms grayscale image between images) while searching for and fixating on airplanes.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -74,5 +74,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "943cbc2b81dc4861873af34727abb5017a52a872b5da24305501e42bd912b73e"
+  "source_hash": "81811514cd55e85db83f714f6f7a98042efb29b7cd6342d0cc482fb75bf4a271"
 }
