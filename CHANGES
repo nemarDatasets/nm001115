@@ -1,4 +1,5 @@
 1.0.8	2026-12-20
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- Aligned the dataset Name and README.md H1 to `EEGET-RSOD (figshare:26943565)` under the upstream-title and standard service-key suffix rules.
 
 1.0.7	2026-12-20

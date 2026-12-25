@@ -1,5 +1,7 @@
 # EEGET-RSOD (figshare:26943565)
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 ## What this dataset is
 
 EEGET-RSOD is a simultaneous electroencephalography (EEG) and eye-tracking dataset for remote sensing object detection. The upstream record describes it as follows: "We introduce the EEGET-RSOD, a simultaneous electroencephalography (EEG) and eye-tracking dataset for remote sensing object detection. This dataset contains EEG and eye-tracking data when 38 remote sensing experts located specific objects in 1,000 remote sensing images within a limited time frame. This task reflects the typical cognitive processes associated with human visual search and object identification in remote sensing imagery. To our knowledge, EEGET-RSOD is the first publicly available dataset to offer synchronized eye-tracking and EEG data for remote sensing images. We believe that this dataset can not only serve to improve the performance of machine learning models across a variety of tasks related to remote sensing interpretation, but will also contribute to advancing research in the broader areas, such as human visual attention and cognitive process of image at the level of brain activity and eye-movement."
