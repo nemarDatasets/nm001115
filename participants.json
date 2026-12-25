@@ -1,4 +1,7 @@
 {
+  "participant_id": {
+    "Description": "Unique participant label, sub-01 to sub-38; one label per person."
+  },
   "sex": {
     "Description": "Sex as listed in Table 1 of the dataset paper (doi:10.1038/s41597-025-04995-w).",
     "Levels": {
