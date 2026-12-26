@@ -34,5 +34,6 @@
     "https://doi.org/10.6084/m9.figshare.26943565.v2",
     "https://doi.org/10.1038/s41597-025-04995-w"
   ],
-  "HowToAcknowledge": "Please cite the Figshare record 'EEGET-RSOD' (creator: ICE HE; version 2, https://doi.org/10.6084/m9.figshare.26943565.v2) and the paper by He et al., 'A simultaneous EEG and eye-tracking dataset for remote sensing object detection', Scientific Data 12 (2025), https://doi.org/10.1038/s41597-025-04995-w."
+  "HowToAcknowledge": "Please cite the Figshare record 'EEGET-RSOD' (creator: ICE HE; version 2, https://doi.org/10.6084/m9.figshare.26943565.v2) and the paper by He et al., 'A simultaneous EEG and eye-tracking dataset for remote sensing object detection', Scientific Data 12 (2025), https://doi.org/10.1038/s41597-025-04995-w.",
+  "DatasetDOI": "10.82901/nemar.nm001115"
 }
