@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001115-blue)](https://doi.org/10.82901/nemar.nm001115)
+
 # EEGET-RSOD (figshare:26943565)
 
 ## What this dataset is
